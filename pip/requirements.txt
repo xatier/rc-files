@@ -1,4 +1,4 @@
-PyYAML==6.0.3
+PyYAML==6.0.4
 black==26.10.1
 flake8-annotations-complexity==0.2.0
 flake8-annotations-coverage==0.0.6
