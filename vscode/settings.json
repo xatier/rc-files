@@ -2,31 +2,25 @@
     "C_Cpp.default.cStandard": "c23",
     "C_Cpp.default.cppStandard": "c++23",
     "C_Cpp.default.intelliSenseMode": "clang-x64",
+    "chat.viewSessions.orientation": "stacked",
     "cmake.configureOnOpen": true,
-    "cmake.options.statusBarVisibility": "compact",
     "cmake.pinnedCommands": [
         "workbench.action.tasks.configureTaskRunner",
         "workbench.action.tasks.runTask"
     ],
-    "dev.containers.dockerPath": "podman",
     "diffEditor.codeLens": true,
-    "diffEditor.ignoreTrimWhitespace": false,
-    "docker.dockerPath": "/usr/bin/podman",
     "docsYaml.telemetry.enableTelemetry": false,
     "editor.bracketPairColorization.enabled": true,
     "editor.cursorBlinking": "solid",
     "editor.cursorStyle": "line",
-    "editor.experimental.preferTreeSitter": [
-        "typescript"
-    ],
     "editor.find.autoFindInSelection": "always",
     "editor.fontFamily": "Inconsolata,'Gen Jyuu Gothic Monospace','monospace', monospace",
     "editor.fontSize": 16,
     "editor.guides.bracketPairs": true,
+    "editor.inlineSuggest.edits.showCollapsed": true,
     "editor.inlineSuggest.enabled": true,
     "editor.lineNumbers": "on",
     "editor.occurrencesHighlight": "multiFile",
-    "editor.renderControlCharacters": true,
     "editor.renderLineHighlight": "all",
     "editor.renderWhitespace": "all",
     "editor.rulers": [
@@ -67,17 +61,25 @@
     "flake8.path": [
         "/home/xatier/work/pip/bin/flake8"
     ],
+    "github.copilot.chat.codesearch.enabled": true,
     "github.copilot.enable": {
         "*": true
     },
-    "gitlens.telemetry.enabled": false,
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "go.lintTool": "golangci-lint",
     "go.toolsManagement.autoUpdate": true,
     "go.useLanguageServer": true,
     "isort.args": [
         "--profile",
         "black"
     ],
-    "javascript.referencesCodeLens.enabled": true,
+    "js/ts.experimental.useTsgo": true,
+    "js/ts.implementationsCodeLens.enabled": true,
+    "js/ts.implementationsCodeLens.showOnAllClassMethods": true,
+    "js/ts.implementationsCodeLens.showOnInterfaceMethods": true,
+    "js/ts.referencesCodeLens.enabled": true,
+    "js/ts.referencesCodeLens.showOnAllFunctions": true,
+    "js/ts.suggest.completeFunctionCalls": true,
     "languageToolLinter.external.apiKey": "",
     "languageToolLinter.external.username": "",
     "languageToolLinter.languageTool.disabledRules": "UPPERCASE_SENTENCE_START,MORFOLOGIK_RULE_EN_US",
@@ -111,9 +113,8 @@
     },
     "search.showLineNumbers": true,
     "search.smartCase": true,
+    "telemetry.editStats.enabled": false,
     "telemetry.telemetryLevel": "off",
-    "typescript.referencesCodeLens.enabled": true,
-    "typescript.updateImportsOnFileMove.enabled": "always",
     "vim.foldfix": true,
     "vim.gdefault": true,
     "vim.highlightedyank.enable": true,
@@ -122,7 +123,6 @@
     "vscode-neovim.neovimExecutablePaths.darwin": "/usr/local/bin/nvim",
     "vscode-neovim.neovimExecutablePaths.linux": "/usr/bin/nvim",
     "vsicons.dontShowNewVersionMessage": true,
-    "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue",
     "window.titleBarStyle": "custom",
     "window.zoomLevel": 3,
     "workbench.colorTheme": "GitHub Dark",
@@ -138,6 +138,14 @@
     "workbench.iconTheme": "vscode-icons",
     "[css]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[go]": {
+        "editor.insertSpaces": false,
+        "editor.formatOnSave": true,
+        "editor.formatOnSaveMode": "file",
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit"
+        }
     },
     "[html]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode"
